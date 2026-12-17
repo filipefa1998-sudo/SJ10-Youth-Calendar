@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SJ10 Youth · Rejoice in Christ 2027</title>
-<meta name="description" content="Youth calendar — activities, temple trips, camps and conferences. Rejoice in Christ, 2027.">
+<meta name="description" content="SJ10 youth calendar — activities, flyers, photos, temple trips, camps and conferences. Rejoice in Christ, 2027.">
 <meta name="theme-color" content="#C27A24">
 <meta property="og:title" content="SJ10 Youth Calendar · Rejoice in Christ">
 <meta property="og:description" content="See every youth activity, temple trip, camp and conference through 2027.">
@@ -486,6 +486,122 @@ button,a,.chip,.day{touch-action:manipulation}
 body.hidden *{animation-play-state:paused!important}
 .rays{will-change:transform}
 
+
+/* ================= YOUTH EXTRAS ================= */
+.sm{padding:7px 12px!important;font-size:13px!important;border-radius:10px!important}
+.toast{z-index:130}
+.bnav{padding:6px 8px;min-width:58px}
+.blk{margin:0 0 16px;padding:14px;border-radius:14px;background:var(--stone)}
+.blk h4{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.ev-flyers{display:grid;gap:10px;margin-bottom:16px}
+.ev-flyers img{width:100%;border-radius:14px;display:block;box-shadow:var(--shadow);cursor:zoom-in;background:var(--stone-2)}
+.slot{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.slot:last-child{margin-bottom:0}
+.slot-top{display:flex;align-items:center;gap:10px}
+.slot-top b{flex:1;font-size:15px}
+.slot-top .cnt{font-size:12px;font-weight:800;color:var(--muted);white-space:nowrap}
+.slot .bar{height:5px;border-radius:9px;background:var(--stone-2);margin-top:8px;overflow:hidden}
+.slot .bar i{display:block;height:100%;background:var(--sun-grad);border-radius:9px;transition:width .6s}
+.who{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.who span{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;background:var(--gold-3);color:var(--ink);padding:4px 6px 4px 10px;border-radius:999px}
+.who span small{font-weight:500;color:var(--muted)}
+.who button{width:20px;height:20px;border-radius:50%;background:rgba(0,0,0,.08);font-size:10px;display:grid;place-items:center}
+.form-blk{background:#FFF3E0;border:1px solid #F3C98C}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.thumbs button{aspect-ratio:1;border-radius:10px;overflow:hidden;position:relative;background:var(--stone-2)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs .plus{position:absolute;inset:0;background:rgba(40,25,10,.55);color:#fff;font-weight:800;font-size:18px;display:grid;place-items:center}
+.flyer-badge{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;background:var(--gold-3);color:var(--gold-ink);margin-left:4px}
+.empty-sm{font-size:13px;color:var(--muted);padding:4px 2px}
+/* birthdays */
+.bday{margin-top:16px;padding:16px 18px;display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#FFF6DC,#FDE3B0);border:1px solid #F0D08A}
+.bday .cake{font-size:42px;flex:none;animation:bob 3s ease-in-out infinite}
+.bday small{display:block;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
+.bday b{font-family:var(--display);font-size:22px}
+.bday .names{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.bday .names span{background:#fff;border-radius:999px;padding:5px 11px;font-weight:800;font-size:13.5px;box-shadow:var(--shadow)}
+.bday .names em{font-style:normal;font-weight:600;color:var(--muted);margin-left:5px}
+/* flyers */
+.flyer-strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:none}
+.flyer-strip::-webkit-scrollbar{display:none}
+.fly{flex:none;width:170px;scroll-snap-align:start;text-align:left;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.fly:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.fly img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block;background:var(--stone-2)}
+.fly div{padding:9px 11px}
+.fly b{display:block;font-size:13.5px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fly small{color:var(--muted);font-size:12px;font-weight:600}
+.flyer-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.flyer-grid .fly{width:auto}
+.fly.past{opacity:.55}
+/* wall */
+.wall-hero{margin-top:18px;border-radius:28px;padding:26px 22px;text-align:center;background:radial-gradient(120% 90% at 50% 0%,#FFF9EC 0%,#FDE6BE 55%,#F7CC8A 100%);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.wall-hero::before{content:"";position:absolute;left:50%;top:-60%;width:160%;aspect-ratio:1;transform:translateX(-50%);background:repeating-conic-gradient(rgba(255,255,255,.5) 0 5deg,transparent 5deg 15deg);animation:spin 100s linear infinite;mask:radial-gradient(circle,#000 0 25%,transparent 60%);-webkit-mask:radial-gradient(circle,#000 0 25%,transparent 60%)}
+.wall-hero>*{position:relative}
+.wall-hero h2{font-family:var(--display);font-style:italic;font-size:clamp(30px,6vw,46px);line-height:1.05;margin:8px 0}
+.wall-hero p{color:var(--ink-2);max-width:520px;margin:0 auto}
+.wall-hero .emos span{display:inline-block;font-size:28px;margin:0 5px;animation:bob 3.5s ease-in-out infinite}
+.wall-hero .emos span:nth-child(2){animation-delay:-.8s}.wall-hero .emos span:nth-child(3){animation-delay:-1.6s}.wall-hero .emos span:nth-child(4){animation-delay:-2.4s}
+.jump{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.jump a{text-decoration:none;font-weight:800;font-size:13px;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid rgba(201,162,39,.35)}
+.wall-sec{scroll-margin-top:80px}
+.poll{padding:16px;margin-bottom:12px}
+.poll h4{font-family:var(--display);font-size:20px;margin-bottom:10px}
+.opt{position:relative;display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);margin-bottom:8px;overflow:hidden;font-weight:700;font-size:14.5px;text-align:left;background:#fff}
+.opt i{position:absolute;left:0;top:0;bottom:0;background:var(--gold-3);transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.opt span{position:relative}
+.opt.mine{border-color:var(--sun)}
+.opt.mine i{background:#FCE1B5}
+.opt[disabled]{cursor:default}
+.meta2{font-size:12px;color:var(--muted);font-weight:600;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.idea-form{padding:14px;margin-bottom:12px}
+.idea-form .two{grid-template-columns:2fr 1fr}
+@media (max-width:560px){.idea-form .two{grid-template-columns:1fr}}
+.ideas{display:grid;gap:10px}
+.idea{padding:12px 14px;display:flex;gap:12px;align-items:flex-start}
+.idea p{font-size:15px;font-weight:600;line-height:1.35}
+.idea small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+.heart{flex:none;display:flex;flex-direction:column;align-items:center;min-width:46px;padding:6px;border-radius:12px;border:1.5px solid var(--line);font-size:18px;transition:transform .15s}
+.heart:active{transform:scale(.9)}
+.heart b{font-size:12px}
+.heart.on{border-color:#D9577B;background:#FDEBF0}
+.heart[disabled]{opacity:.4}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.tag.planned{background:#E3F5E8;color:#1F7A3A}
+.tag.pending{background:#F1EDE6;color:var(--muted)}
+.idea-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.photo-wall{columns:3 220px;column-gap:10px}
+.photo-wall>button{display:block;width:100%;margin:0 0 10px;break-inside:avoid;border-radius:14px;overflow:hidden;position:relative;box-shadow:var(--shadow);background:var(--stone-2)}
+.photo-wall img{width:100%;display:block}
+.photo-wall .cap{position:absolute;left:0;right:0;bottom:0;padding:20px 10px 8px;background:linear-gradient(transparent,rgba(40,24,10,.65));color:#fff;font-size:12px;font-weight:700;text-align:left}
+@media (max-width:640px){.photo-wall{columns:2;column-gap:8px}.photo-wall>button{margin-bottom:8px}}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:110;background:rgba(24,16,8,.95);display:none;flex-direction:column}
+.lb.open{display:flex;animation:viewIn .25s}
+.lb-stage{flex:1;display:grid;place-items:center;min-height:0;padding:calc(64px + env(safe-area-inset-top)) 10px 6px;touch-action:pan-y}
+.lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
+.lb-x{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:18px;display:grid;place-items:center;z-index:2}
+.lb-count{position:absolute;top:calc(24px + env(safe-area-inset-top));left:18px;color:rgba(255,255,255,.8);font-size:13px;font-weight:700}
+.lb-bar{display:flex;gap:8px;align-items:center;padding:12px 14px calc(12px + env(safe-area-inset-bottom));color:#fff}
+.lb-bar .cap{flex:1;font-size:14px;font-weight:700;min-width:0}
+.lb-bar .cap small{display:block;font-weight:500;opacity:.75}
+.lb-bar button{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.16);color:#fff;font-size:17px;flex:none}
+/* uploads, roster, forms */
+.form .drop{display:block;border:2px dashed var(--line);border-radius:14px;padding:20px;text-align:center;font-weight:700;color:var(--ink-2);cursor:pointer;background:var(--stone);text-transform:none;letter-spacing:0;font-size:15px}
+.form .drop input{display:none}
+.previews{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px}
+.previews img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.previews img.one{aspect-ratio:auto;max-height:340px;object-fit:contain;grid-column:1/-1;background:var(--stone)}
+.roster-row{display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.roster-row:last-child{border:0}
+.roster-row b{flex:1;font-size:15px;min-width:0}
+.roster-row small{color:var(--muted);font-size:12px;font-weight:700;white-space:nowrap}
+.org{flex:none;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;color:#fff}
+.org.YW{background:#D9577B}.org.YM{background:#2F7FB8}
+.formchk{display:flex;align-items:center;gap:12px;padding:12px;border-radius:12px;border:1.5px solid var(--line);margin-bottom:8px;font-weight:700;cursor:pointer;background:#fff}
+.formchk input{width:22px;height:22px;accent-color:#3A9D5D;flex:none}
+.formchk.on{border-color:#9ED3AE;background:#EEF8F1}
+@media (hover:none){.fly:hover{transform:none;box-shadow:var(--shadow)}}
+
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.hero h1 .word{opacity:1;transform:none}}
 </style>
 </head>
@@ -500,6 +616,7 @@ body.hidden *{animation-play-state:paused!important}
     <nav class="tabs" role="tablist">
       <button class="tab active" data-go="home">Home</button>
       <button class="tab" data-go="calendar">Calendar</button>
+      <button class="tab" data-go="wall">Wall</button>
       <button class="tab" data-go="share">Share</button>
       <button class="tab" data-go="resources">Resources</button>
     </nav>
@@ -616,8 +733,15 @@ body.hidden *{animation-play-state:paused!important}
       <div class="stats" id="stats"></div>
     </div>
 
+    <div class="card bday reveal" id="bdayCard" style="display:none"></div>
+
     <div class="section-title reveal"><div><h2>Coming up</h2><p>The next few things on the calendar</p></div><button class="link-btn" data-go="calendar">Full calendar →</button></div>
     <div class="ev-list" id="upcomingList"></div>
+
+    <div id="homeFlyersWrap" style="display:none">
+      <div class="section-title"><div><h2>Flyers</h2><p>Tap one to see it full size or save it</p></div><button class="link-btn" data-go="wall">The Wall →</button></div>
+      <div class="flyer-strip" id="homeFlyers"></div>
+    </div>
 
     <div class="section-title reveal"><div><h2>This month’s invitation</h2><p>Fast Sunday — pick one FSY invitation and live it all month</p></div></div>
     <div class="card invite reveal" id="inviteCard"></div>
@@ -651,7 +775,35 @@ body.hidden *{animation-play-state:paused!important}
     <div class="legend" id="legend"></div>
   </section>
 
-  <!-- ================= RESOURCES ================= -->
+  <!-- ================= WALL ================= -->
+  <section class="view" id="view-wall">
+    <div class="wall-hero reveal">
+      <div class="emos"><span>🖼️</span><span>📊</span><span>💡</span><span>📸</span></div>
+      <h2>The Youth Wall</h2>
+      <p>Flyers, polls, your ideas and photos from our activities — all in one place.</p>
+      <div class="jump"><a href="#" data-jump="secFlyers">🖼️ Flyers</a><a href="#" data-jump="secPolls">📊 Polls</a><a href="#" data-jump="secIdeas">💡 Idea box</a><a href="#" data-jump="secPhotos">📸 Photos</a></div>
+    </div>
+
+    <div class="wall-sec" id="secFlyers"><div class="section-title"><div><h2>Flyers</h2><p>Everything coming up, poster-style</p></div><span id="wallFlyerAct"></span></div>
+    <div class="flyer-grid" id="flyerGrid"></div></div>
+
+    <div class="wall-sec" id="secPolls"><div class="section-title"><div><h2>Polls</h2><p>Vote — your leaders are listening 👂</p></div><span id="wallPollAct"></span></div>
+    <div id="pollList"></div></div>
+
+    <div class="wall-sec" id="secIdeas"><div class="section-title"><div><h2>Idea box</h2><p>What should we do next? Drop an idea, heart the ones you love.</p></div><span id="ideaNote"></span></div>
+    <form class="card idea-form form" id="ideaForm">
+      <div class="two"><label>Your idea<input name="text" required maxlength="160" placeholder="e.g. Glow-in-the-dark capture the flag"></label><label>Name <span class="hint">(optional)</span><input name="name" maxlength="30" placeholder="First name"></label></div>
+      <div class="row" style="align-items:center"><button class="btn btn-gold" type="submit">💡 Send idea</button><span class="hint">A leader OKs new ideas before they show for everyone.</span></div>
+    </form>
+    <div id="ideaPollBtn" style="margin-bottom:10px"></div>
+    <div class="ideas" id="ideaList"></div></div>
+
+    <div class="wall-sec" id="secPhotos"><div class="section-title"><div><h2>Photo wall</h2><p>Relive the good times</p></div><span id="wallPhotoAct"></span></div>
+    <div class="filters" id="photoFilters"></div>
+    <div class="photo-wall" id="photoWall"></div></div>
+  </section>
+
+  <!-- ================= SHARE ================= -->
   <section class="view" id="view-share">
     <div class="share-hero reveal">
       <div class="lsi"><span class="l">Love</span><span class="s">Share</span><span class="i">Invite</span></div>
@@ -698,12 +850,18 @@ body.hidden *{animation-play-state:paused!important}
 <nav class="bottomnav"><div class="in">
   <button class="bnav active" data-go="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</button>
   <button class="bnav" data-go="calendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendar</button>
+  <button class="bnav" data-go="wall"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg>Wall</button>
   <button class="bnav" data-go="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 6c-2.2 4.6-9.2 9-9.2 9z"/></svg>Share</button>
   <button class="bnav" data-go="resources"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 7h6"/></svg>Resources</button>
 </div></nav>
 
 <button class="fab" id="fab" title="Add event" aria-label="Add event">+</button>
 <div class="scrim" id="scrim"><div class="sheet" id="sheet"></div></div>
+<div class="lb" id="lb" role="dialog" aria-label="Picture viewer">
+  <button class="lb-x" onclick="closeLB()" aria-label="Close">✕</button><span class="lb-count" id="lbCount"></span>
+  <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
+  <div class="lb-bar"><button id="lbPrev" onclick="stepLB(-1)" aria-label="Previous">‹</button><div class="cap" id="lbCap"></div><button onclick="saveLB()" aria-label="Save or share">⬇️</button><button id="lbDel" onclick="delLB(this)" aria-label="Delete">🗑️</button><button id="lbNext" onclick="stepLB(1)" aria-label="Next">›</button></div>
+</div>
 <div class="toast" id="toast"></div>
 <canvas id="confetti"></canvas>
 
@@ -792,7 +950,7 @@ const RESOURCES = [
 
 const DEFAULT_SETTINGS = {
   wardName:"SJ10 Youth",
-  announcement:"Welcome to the 2027 youth calendar! ✦ Rejoice in Christ ✦ Combined activity is the 3rd week of every month unless leaders say otherwise ✦ Youth temple baptisms near the end of each month — bring your recommend!",
+  announcement:"Welcome to the 2027 youth calendar! ✦ Rejoice in Christ ✦ Combined activity is the 3rd week of every month unless leaders say otherwise ✦ Youth temple baptisms near the end of each month — bring your recommend! ✦ Check the Wall for flyers, polls and photos",
   invites:{},
   seedPublished:false
 };
@@ -849,7 +1007,7 @@ async function initStore(){
     try{remoteEvents=JSON.parse(localStorage.getItem("y_events")||"[]")}catch{remoteEvents=[]}
     try{settings={...DEFAULT_SETTINGS,...JSON.parse(localStorage.getItem("y_settings")||"{}")}}catch{}
     role=sessionStorage.getItem("y_role");
-    renderAll();return;
+    initExtras();renderAll();return;
   }
   const v="10.12.2";
   await loadScript(`https://www.gstatic.com/firebasejs/${v}/firebase-app-compat.js`);
@@ -857,18 +1015,19 @@ async function initStore(){
   await loadScript(`https://www.gstatic.com/firebasejs/${v}/firebase-firestore-compat.js`);
   firebase.initializeApp(FIREBASE_CONFIG);
   db=firebase.firestore(); auth=firebase.auth();
+  initExtras();
   auth.onAuthStateChanged(u=>{
     const saved=sessionStorage.getItem("y_role");
     role = (saved==="master"||saved==="leader") ? saved : null;
     if(role==="master"&&!myName){myName="Unga";localStorage.setItem("y_myName",myName)}
     renderAll();
   });
-  db.collection("youthEvents").onSnapshot(snap=>{remoteEvents=snap.docs.map(d=>({id:d.id,...d.data()}));renderAll()},err=>console.error(err));
+  db.collection("youthEvents").onSnapshot(snap=>{remoteEvents=snap.docs.map(d=>({id:d.id,...d.data()}));scheduleRender()},err=>console.error(err));
   db.collection("youthSettings").onSnapshot(snap=>{
     const main=snap.docs.find(d=>d.id==="main")?.data()||{};
     const board=snap.docs.find(d=>d.id==="board")?.data()||{};
     settings={...DEFAULT_SETTINGS,...main,...board,invites:{...(board.invites||{})}};
-    renderAll();
+    scheduleRender();
   });
 }
 const saveLocal=()=>{localStorage.setItem("y_events",JSON.stringify(remoteEvents));localStorage.setItem("y_settings",JSON.stringify(settings))};
@@ -903,8 +1062,9 @@ const canEdit=ev=>role==="master"||(role==="leader"&&ev.author&&myName&&ev.autho
 
 async function login(code){
   code=code.trim(); if(!code)return false;
-  if(await sha(code)===CODE_HASH.master){role="master";sessionStorage.setItem("y_role",role);return true}
-  if(await sha(code.toLowerCase())===CODE_HASH.leader){role="leader";sessionStorage.setItem("y_role",role);return true}
+  const H={...CODE_HASH,...(settings.codeHash||{})};
+  if(await sha(code)===H.master){role="master";sessionStorage.setItem("y_role",role);return true}
+  if(await sha(code.toLowerCase())===H.leader){role="leader";sessionStorage.setItem("y_role",role);return true}
   return false;
 }
 async function logout(){role=null;sessionStorage.removeItem("y_role");if(LIVE&&auth)await auth.signOut();renderAll();toast("Signed out — view only")}
@@ -927,7 +1087,7 @@ function renderAll(){
   $("#tickerText").textContent=settings.announcement||DEFAULT_SETTINGS.announcement;
   renderLeaderBar();renderUpNext();renderStats();renderUpcoming();renderInvite();renderFilters();
   if(current==="calendar")renderCalendar();
-  renderResources();renderShare();observeReveals();
+  renderResources();renderShare();renderBday();renderHomeFlyers();renderWall();observeReveals();
 }
 
 function renderLeaderBar(){
@@ -941,6 +1101,7 @@ function renderLeaderBar(){
     <span class="hint" style="flex:1">${role==="master"?"You can change anything and everything.":"You can add events and edit or delete the ones you posted."}</span>
     <button class="btn btn-line" onclick="openNameSheet()">Change name</button>
     <button class="btn btn-line" onclick="openBoardSheet()">📣 News & invitation</button>
+    <button class="btn btn-line" onclick="openRoster()">👥 Roster & birthdays</button>
     ${role==="master"?'<button class="btn btn-dark" onclick="openMasterSheet()">👑 Master settings</button>':""}
     <button class="btn btn-line" onclick="logout()">Sign out</button>`;
 }
@@ -985,7 +1146,7 @@ function countUp(el,to){const t0=performance.now(),d=1100;const f=n=>{const p=Ma
 function evItem(e){const c=cat(e.cat),d=parse(e.start);
   return `<button class="card ev-item reveal" onclick="openEvent('${e.id}')" style="--c:${c.color}">
     <div class="datechip" style="--c:${c.color}"><div class="m">${MON[d.getMonth()].slice(0,3)}</div><div class="d">${d.getDate()}</div><div class="w">${DOW[d.getDay()]}</div></div>
-    <div style="min-width:0"><div class="ti">${esc(e.title)}</div><div class="sub">${fmtRange(e)} · ${fmtTimes(e)}${e.location?" · "+esc(e.location):""}</div><div style="margin-top:6px"><span class="pill" style="--c:${c.color}">${c.emo} ${c.label}</span>${friendsOk(e)?'<span class="friends-badge">👋 Bring a friend</span>':""}</div></div>
+    <div style="min-width:0"><div class="ti">${esc(e.title)}</div><div class="sub">${fmtRange(e)} · ${fmtTimes(e)}${e.location?" · "+esc(e.location):""}</div><div style="margin-top:6px"><span class="pill" style="--c:${c.color}">${c.emo} ${c.label}</span>${friendsOk(e)?'<span class="friends-badge">👋 Bring a friend</span>':""}${hasFlyer(e)?'<span class="flyer-badge">🖼️ Flyer</span>':""}</div></div>
     <span class="arrow">›</span></button>`}
 function renderUpcoming(){
   const t=todayStr(),list=allEvents().filter(e=>(e.end||e.start)>=t&&e.cat!=="family").slice(0,5);
@@ -1100,17 +1261,18 @@ $("#calBody").addEventListener("click",e=>{
 /* =====================================================================
    SHEETS (modals)
    ===================================================================== */
-let sheetOpen=false,pendingBack=false,ignorePop=false;
+let sheetOpen=false,pendingBack=false,ignorePop=false,sheetRefresh=null;
 const buzz=(p=8)=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
-function openSheet(html,color){
-  const s=$("#sheet"),sc=$("#scrim");
-  s.innerHTML='<div class="grab"></div>'+html;s.style.setProperty("--c",color||"#C27A24");s.style.transform="";s.scrollTop=0;
+function openSheet(html,color,keep){
+  const s=$("#sheet"),sc=$("#scrim"),top=s.scrollTop;
+  if(!keep)sheetRefresh=null;
+  s.innerHTML='<div class="grab"></div>'+html;s.style.setProperty("--c",color||"#C27A24");s.style.transform="";s.scrollTop=keep?top:0;
   if(pendingBack){pendingBack=false}            // reuse the history entry we were about to pop
   else if(!sheetOpen){history.pushState({...(history.state||{}),sheet:1},"",location.href)}
   sheetOpen=true;sc.classList.remove("closing");sc.classList.add("open");document.body.style.overflow="hidden";
 }
 function reallyClose(){
-  const sc=$("#scrim");if(!sheetOpen)return;sheetOpen=false;
+  const sc=$("#scrim");if(!sheetOpen)return;sheetOpen=false;sheetRefresh=null;
   sc.classList.add("closing");document.body.style.overflow="";
   setTimeout(()=>{if(!sheetOpen){sc.classList.remove("open","closing");$("#sheet").style.transform=""}},260);
 }
@@ -1120,8 +1282,9 @@ function closeSheet(){
 }
 window.addEventListener("popstate",()=>{
   if(ignorePop){ignorePop=false;return}
+  if(lbOpen){hideLB();return}
   if(sheetOpen){reallyClose();return}
-  const h=location.hash.replace("#","");go(["calendar","resources","share"].includes(h)?h:"home",false);
+  const h=location.hash.replace("#","");go(["calendar","resources","share","wall"].includes(h)?h:"home",false);
 });
 /* swipe the sheet down to close it */
 (function(){const s=$("#sheet");let y0=null,dy=0;
@@ -1132,6 +1295,7 @@ window.addEventListener("popstate",()=>{
 })();
 $("#scrim").addEventListener("click",e=>{if(e.target.id==="scrim")closeSheet()});
 document.addEventListener("keydown",e=>{
+  if(lbOpen){if(e.key==="Escape")closeLB();if(e.key==="ArrowLeft")stepLB(-1);if(e.key==="ArrowRight")stepLB(1);return}
   if(e.key==="Escape"&&sheetOpen){closeSheet();return}
   if(sheetOpen||/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName))return;
   if(current==="calendar"&&calView!=="agenda"){if(e.key==="ArrowLeft")shift(-1);if(e.key==="ArrowRight")shift(1);if(e.key==="t")$("#todayBtn").click()}
@@ -1146,11 +1310,12 @@ function openDay(ds){
   observeReveals();
 }
 
-function openEvent(id){
-  const e=allEvents().find(x=>x.id===id);if(!e){toast("That event isn’t on the calendar anymore");return}
+function openEvent(id,refresh){
+  const e=allEvents().find(x=>x.id===id);if(!e){if(!refresh)toast("That event isn’t on the calendar anymore");return}
   const c=cat(e.cat);
   const maps=e.location?`https://maps.google.com/?q=${encodeURIComponent(e.location)}`:"";
   openSheet(head(e.title,c.label,c.emo)+`<div class="sheet-body">
+    ${flyersBlock(e)}
     <div class="info">
       <div><span class="k">📅</span><div><small>When</small>${fmtRange(e)}<br>${fmtTimes(e)}</div></div>
       ${e.location?`<div><span class="k">📍</span><div><small>Where</small><a href="${maps}" target="_blank" rel="noopener">${esc(e.location)}</a></div></div>`:""}
@@ -1159,7 +1324,8 @@ function openEvent(id){
       ${e.cat==="family"?`<div><span class="k">🏡</span><div><small>Heads up</small>Family week — no youth activity.</div></div>`:""}
     </div>
     ${e.desc?`<div class="desc">${esc(e.desc)}</div>`:""}
-    <div class="row">
+    ${formsBlock(e)}
+    <div class="row" style="margin-bottom:16px">
       ${e.cat!=="family"?`<button class="btn btn-gold" onclick="imIn('${e.id}')">🙌 I’m in!</button>`:""}
       <a class="btn btn-line" href="${gcalLink(e)}" target="_blank" rel="noopener">Google Calendar</a>
       <button class="btn btn-line" onclick="downloadICS(['${e.id}'])">Apple / Outlook</button>
@@ -1167,9 +1333,14 @@ function openEvent(id){
       ${e.link?`<a class="btn btn-line" href="${esc(e.link)}" target="_blank" rel="noopener">More info ↗</a>`:""}
       ${friendsOk(e)?`<button class="btn inv-btn" onclick="inviteFriend('${e.id}')">💌 Invite a friend</button>`:""}
     </div>
-    ${canEdit(e)?`<div class="row" style="margin-top:12px"><button class="btn btn-dark" onclick="openEditor('${e.id}')">✏️ Edit</button><button class="btn btn-danger" onclick="confirmDelete('${e.id}')">Delete</button></div>`:""}
+    ${signupsBlock(e)}
+    ${photosBlock(e)}
+    ${role?`<div class="row" style="margin-top:4px">${canEdit(e)?`<button class="btn btn-dark" onclick="openEditor('${e.id}')">✏️ Edit</button>`:""}<button class="btn btn-line" onclick="openFlyerSheet('${e.id}')">🖼️ Add flyer</button>${canEdit(e)?`<button class="btn btn-danger" onclick="confirmDelete('${e.id}')">Delete</button>`:""}</div>`:""}
     <div class="byline">${e.author?`Posted by ${esc(e.author)}`:""}${e.updatedAt?` · updated ${new Date(e.updatedAt).toLocaleDateString()}`:""}</div>
-  </div>`,c.color);
+  </div>`,c.color,!!refresh);
+  sheetRefresh=()=>openEvent(id,true);
+  const fl=LB["ev-fl"]||[];
+  $$("#sheet .ev-flyers img").forEach(async(img,i)=>{const d=fl[i]&&await getMedia(fl[i].id);if(d&&img.isConnected)img.src=d});
   history.replaceState(history.state,"","#e="+encodeURIComponent(id));
 }
 
@@ -1177,7 +1348,7 @@ function openEvent(id){
 function openEditor(id,dateStr){
   if(!role)return openLogin();
   if(!myName)return openNameSheet(()=>openEditor(id,dateStr));
-  const e=id?allEvents().find(x=>x.id===id):{title:"",cat:"combined",start:dateStr||todayStr(),end:"",time:"",endTime:"",location:"",lead:"",bring:"",desc:"",link:""};
+  const e=id?allEvents().find(x=>x.id===id):{title:"",cat:"combined",start:dateStr||todayStr(),end:"",time:"",endTime:"",location:"",lead:"",bring:"",desc:"",link:"",slots:[],needsForm:false,formLink:""};
   if(id&&!canEdit(e)){toast("You can only edit events you posted");return}
   openSheet(head(id?"Edit event":"New event",id?"Update details":"Add to the youth calendar","✏️")+`<div class="sheet-body"><form class="form" id="evForm">
     <label>Title<input name="title" required maxlength="90" value="${esc(e.title)}" placeholder="e.g. Combined Youth — Service Night"></label>
@@ -1188,6 +1359,9 @@ function openEditor(id,dateStr){
     <div class="two"><label>In charge<input name="lead" value="${esc(e.lead)}" placeholder="Leader or class"></label><label>What to bring<input name="bring" value="${esc(e.bring)}" placeholder="Recommend, $5, water…"></label></div>
     <label>Details<textarea name="desc" placeholder="What's happening, dress, rides…">${esc(e.desc)}</textarea></label>
     <label class="chk"><input type="checkbox" name="friends" ${friendsOk(e)?"checked":""}><span>👋 Great for bringing a friend<small>Shows on the Share tab with an “Invite a friend” button</small></span></label>
+    <label>🙋 Sign-up needs <span class="hint">(optional — one per line, e.g. “Drivers · 4” or “Snacks · 3”. Parents & leaders sign up right on the event.)</span><textarea name="slots" style="min-height:70px" placeholder="Drivers · 4&#10;Snacks · 3&#10;Setup crew">${esc((e.slots||[]).map(x=>x.label+(x.need?" · "+x.need:"")).join("\n"))}</textarea></label>
+    <label class="chk"><input type="checkbox" name="needsForm" ${e.needsForm?"checked":""}><span>📝 Needs a permission form<small>Youth see a reminder; leaders can check off who turned it in</small></span></label>
+    <label>Permission form link <span class="hint">(optional)</span><input type="url" name="formLink" value="${esc(e.formLink||"")}" placeholder="https://"></label>
     <label>Link <span class="hint">(optional — sign-up form, Church page…)</span><input type="url" name="link" value="${esc(e.link)}" placeholder="https://"></label>
     ${!id?`<div class="two"><label>Repeat<select name="repeat"><option value="">Does not repeat</option><option value="weekly">Every week</option><option value="monthly">Monthly (same week & day)</option></select></label><label>Repeat until<input type="date" name="until"></label></div>`:""}
     ${role==="master"&&id?`<label>Posted by <span class="hint">(master can reassign)</span><input name="author" value="${esc(e.author)}"></label>`:""}
@@ -1196,7 +1370,7 @@ function openEditor(id,dateStr){
   $("#evForm").onsubmit=async ev=>{
     ev.preventDefault();const f=Object.fromEntries(new FormData(ev.target));
     if(f.end&&f.end<f.start){toast("End date is before start date");return}
-    const base={title:f.title.trim(),cat:f.cat,start:f.start,end:f.end||f.start,time:f.time,endTime:f.endTime,location:f.location.trim(),lead:f.lead.trim(),bring:f.bring.trim(),desc:f.desc.trim(),link:f.link.trim(),friends:f.friends==='on'};
+    const base={title:f.title.trim(),cat:f.cat,start:f.start,end:f.end||f.start,time:f.time,endTime:f.endTime,location:f.location.trim(),lead:f.lead.trim(),bring:f.bring.trim(),desc:f.desc.trim(),link:f.link.trim(),friends:f.friends==='on',slots:parseSlots(f.slots),needsForm:f.needsForm==='on',formLink:(f.formLink||"").trim()};
     try{
       if(id){await saveEvent({...e,...base,author:(role==="master"&&f.author)?f.author.trim():e.author,seed:false});toast("Saved ✓")}
       else{
@@ -1279,6 +1453,11 @@ function openMasterSheet(){
     <label>Calendar name<input name="wardName" value="${esc(settings.wardName)}"></label>
     <button class="btn btn-gold" type="submit">Save name</button></form>
     <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+    <form class="form" id="codeForm">
+      <label>Calendar codes<span class="hint">Change the leader and master codes. Leave a box empty to keep the current one. Leader codes ignore capital letters.</span></label>
+      <div class="two"><label>New leader code<input name="lc" type="password" autocomplete="new-password" minlength="4"></label><label>New master code<input name="mc" type="password" autocomplete="new-password" minlength="4"></label></div>
+      <button class="btn btn-dark" type="submit">Save codes</button></form>
+    <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
     <div class="form">
       <label>Starter calendar<span class="hint">${settings.seedPublished?"✓ The 2027 starter events are saved as real events — edit them like any other.":"The 2027 events from your PDFs are showing as a starter. Publish them so they’re saved and fully editable."}</span></label>
       ${settings.seedPublished?"":'<button class="btn btn-dark" id="pubSeed">Publish starter events</button>'}
@@ -1286,9 +1465,12 @@ function openMasterSheet(){
       <div class="row"><button class="btn btn-line" id="expBtn">⬇️ Export backup</button><label class="btn btn-line" style="text-transform:none;letter-spacing:0;font-size:14px">⬆️ Import backup<input type="file" accept=".json" id="impFile" hidden></label></div>
     </div></div>`);
   $("#masterForm").onsubmit=async e=>{e.preventDefault();await saveSettings({wardName:new FormData(e.target).get("wardName").trim()||"Youth"},"main");toast("Saved ✓")};
+  $("#codeForm").onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));const lc=f.lc.trim(),mc=f.mc.trim();if(!lc&&!mc){toast("Type a new code first");return}
+    const codeHash={...(settings.codeHash||{})};if(lc)codeHash.leader=await sha(lc.toLowerCase());if(mc)codeHash.master=await sha(mc);
+    try{await saveSettings({codeHash},"main");e.target.reset();toast("Codes updated ✓ — share the leader code with your leaders")}catch{toast("Couldn’t save")}};
   if($("#pubSeed"))$("#pubSeed").onclick=async()=>{await publishSeed();toast("Starter events published ✓");confetti();openMasterSheet()};
-  $("#expBtn").onclick=()=>{const blob=new Blob([JSON.stringify({events:allEvents(),settings},null,2)],{type:"application/json"});dl(blob,`youth-calendar-backup-${todayStr()}.json`)};
-  $("#impFile").onchange=async e=>{const file=e.target.files[0];if(!file)return;try{const data=JSON.parse(await file.text());let n=0;for(const ev of (data.events||[])){if(ev.id&&ev.title&&ev.start){await saveEvent({...ev,seed:false});n++}}toast(`Imported ${n} events ✓`)}catch{toast("That file didn’t look like a backup")}};
+  $("#expBtn").onclick=()=>{const {codeHash,...safeSettings}=settings;const blob=new Blob([JSON.stringify({events:allEvents(),settings:safeSettings,roster:X.roster,ideas:X.ideas,polls:X.polls,signups:X.signups,forms:X.forms},null,2)],{type:"application/json"});dl(blob,`youth-calendar-backup-${todayStr()}.json`)};
+  $("#impFile").onchange=async e=>{const file=e.target.files[0];if(!file)return;try{const data=JSON.parse(await file.text());let n=0;for(const ev of (data.events||[])){if(ev.id&&ev.title&&ev.start){await saveEvent({...ev,seed:false});n++}}for(const k of ["roster","ideas","polls","signups","forms"])for(const x of (data[k]||[]))if(x.id)await xPut(k,x);toast(`Imported ${n} events ✓`)}catch{toast("That file didn’t look like a backup")}};
 }
 
 /* =====================================================================
@@ -1469,10 +1651,359 @@ $("#another").addEventListener("click",()=>{$("#mcard").classList.add("shake");s
 $("#didIt").addEventListener("click",didIt);
 $("#deckSeg").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b)return;deckKind=b.dataset.k;$$("#deckSeg button").forEach(x=>x.classList.toggle("active",x===b));drawIdea()});
 
+/* =====================================================================
+   YOUTH EXTRAS — flyers · photo wall · sign-ups · idea box & polls ·
+   roster & birthdays · permission forms
+   ===================================================================== */
+const XCOLS={flyers:"youthFlyers",photos:"youthPhotos",ideas:"youthIdeas",polls:"youthPolls",signups:"youthSignups",roster:"youthRoster",forms:"youthForms"};
+const X={flyers:[],photos:[],ideas:[],polls:[],signups:[],roster:[],forms:[]};
+const LB={},mediaCache=new Map();
+const uid=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const lsGet=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch{return d}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{toast("This device is out of space for demo-mode pictures");return false}};
+const evById=id=>allEvents().find(e=>e.id===id);
+const hasFlyer=e=>X.flyers.some(f=>f.eventId===e.id);
+let rq=0;
+function scheduleRender(){cancelAnimationFrame(rq);rq=requestAnimationFrame(()=>{renderAll();if(sheetOpen&&typeof sheetRefresh==="function")sheetRefresh()})}
+
+function initExtras(){
+  if(!LIVE){for(const k in XCOLS)X[k]=lsGet("y_x_"+k,[]);return}
+  for(const k in XCOLS)db.collection(XCOLS[k]).onSnapshot(snap=>{X[k]=snap.docs.map(d=>({id:d.id,...d.data()}));scheduleRender()},err=>console.error(k,err));
+}
+function deepMerge(t,p){for(const k in p){if(p[k]&&typeof p[k]==="object"&&!Array.isArray(p[k])){t[k]=t[k]&&typeof t[k]==="object"?t[k]:{};deepMerge(t[k],p[k])}else t[k]=p[k]}}
+async function xPut(k,obj){
+  if(!LIVE){const a=X[k],i=a.findIndex(x=>x.id===obj.id);if(i>=0)a[i]=obj;else a.push(obj);lsSet("y_x_"+k,a);scheduleRender();return}
+  const {id,...d}=obj;await db.collection(XCOLS[k]).doc(id).set(d);
+}
+async function xMerge(k,id,patch){
+  if(!LIVE){let o=X[k].find(x=>x.id===id);if(!o){o={id};X[k].push(o)}deepMerge(o,patch);lsSet("y_x_"+k,X[k]);scheduleRender();return}
+  await db.collection(XCOLS[k]).doc(id).set(patch,{merge:true});
+}
+async function xDel(k,id){
+  if(!LIVE){X[k]=X[k].filter(x=>x.id!==id);lsSet("y_x_"+k,X[k]);scheduleRender();return}
+  await db.collection(XCOLS[k]).doc(id).delete();
+}
+async function xInc(k,id,path,n){
+  if(!LIVE){const o=X[k].find(x=>x.id===id);if(!o)return;const ps=path.split(".");let t=o;for(let i=0;i<ps.length-1;i++){t[ps[i]]=t[ps[i]]||{};t=t[ps[i]]}const L=ps[ps.length-1];t[L]=Math.max(0,(t[L]||0)+n);lsSet("y_x_"+k,X[k]);scheduleRender();return}
+  await db.collection(XCOLS[k]).doc(id).update({[path]:firebase.firestore.FieldValue.increment(n)});
+}
+/* full-size pictures live in their own docs so lists stay light */
+async function putMedia(id,data){
+  mediaCache.set(id,data);
+  if(!LIVE){const m=lsGet("y_x_media",{});m[id]=data;lsSet("y_x_media",m);return}
+  await db.collection("youthMedia").doc(id).set({data});
+}
+async function getMedia(id){
+  if(mediaCache.has(id))return mediaCache.get(id);
+  let d=null;
+  if(!LIVE)d=lsGet("y_x_media",{})[id]||null;
+  else{try{const s=await db.collection("youthMedia").doc(id).get();d=s.exists?s.data().data:null}catch(e){console.error(e)}}
+  if(d)mediaCache.set(id,d);return d;
+}
+async function delMedia(id){
+  mediaCache.delete(id);
+  if(!LIVE){const m=lsGet("y_x_media",{});delete m[id];lsSet("y_x_media",m);return}
+  await db.collection("youthMedia").doc(id).delete();
+}
+function armDel(btn,fn,label){
+  if(btn.dataset.arm){Promise.resolve(fn()).then(()=>toast(label||"Removed")).catch(err=>{console.error(err);toast("Couldn’t remove")});return}
+  btn.dataset.arm=1;const t=btn.textContent;btn.textContent="Tap again";
+  setTimeout(()=>{if(btn.isConnected){delete btn.dataset.arm;btn.textContent=t}},2600);
+}
+
+/* ---------- pictures: photos, screenshots, PDFs → compressed JPEG ---------- */
+async function fileToSource(file){
+  if(file.type==="application/pdf"||/\.pdf$/i.test(file.name)){
+    if(!window.pdfjsLib){await loadScript("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js");pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"}
+    const pdf=await pdfjsLib.getDocument({data:await file.arrayBuffer()}).promise,pg=await pdf.getPage(1);
+    const v0=pg.getViewport({scale:1}),vp=pg.getViewport({scale:2000/Math.max(v0.width,v0.height)});
+    const c=document.createElement("canvas");c.width=Math.round(vp.width);c.height=Math.round(vp.height);
+    const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);
+    await pg.render({canvasContext:x,viewport:vp}).promise;return c;
+  }
+  const url=URL.createObjectURL(file);
+  try{return await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=url})}
+  finally{setTimeout(()=>URL.revokeObjectURL(url),4000)}
+}
+function shrink(src,max,q,limit){
+  const w0=src.naturalWidth||src.width,h0=src.naturalHeight||src.height;let m=max,qq=q,out;
+  for(let i=0;i<8;i++){
+    const r=Math.min(1,m/Math.max(w0,h0)),c=document.createElement("canvas");c.width=Math.max(1,Math.round(w0*r));c.height=Math.max(1,Math.round(h0*r));
+    const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(src,0,0,c.width,c.height);
+    out={data:c.toDataURL("image/jpeg",qq),w:c.width,h:c.height};if(out.data.length<=limit)return out;
+    qq=Math.max(.5,qq-.08);m=Math.round(m*.85);
+  }
+  return out;
+}
+async function makeMedia(file,max){const src=await fileToSource(file);return {full:shrink(src,max,.86,900000),thumb:shrink(src,640,.74,140000)}}
+function eventOptions(sel,{past=true,desc=false}={}){
+  const t=todayStr();let evs=allEvents().filter(e=>e.cat!=="family"&&(past||(e.end||e.start)>=t||e.id===sel));
+  if(desc)evs=[...evs].reverse();
+  return evs.map(e=>`<option value="${e.id}" ${e.id===sel?"selected":""}>${esc(e.title)} · ${fmtRange(e)}</option>`).join("");
+}
+
+/* ---------- flyers ---------- */
+function flyerSort(){
+  const t=todayStr();
+  return X.flyers.map(f=>{const e=f.eventId&&evById(f.eventId);return {...f,ev:e||null,past:e?(e.end||e.start)<t:false,when:e?e.start:"9999"}})
+    .sort((a,b)=>(a.past-b.past)||(a.past?b.when.localeCompare(a.when):a.when.localeCompare(b.when))||(b.createdAt||0)-(a.createdAt||0));
+}
+const flyItem=f=>({...f,kind:"flyers",title:f.title||f.ev?.title||"Flyer",sub:f.ev?fmtRange(f.ev):"Youth flyer"});
+function flyCard(f,i,grp){return `<button class="card fly ${f.past?"past":""}" onclick="openLB('${grp}',${i})"><img src="${f.thumb}" alt="Flyer: ${esc(f.title)}" loading="lazy"><div><b>${esc(f.title||f.ev?.title||"Flyer")}</b><small>${f.ev?fmtRange(f.ev):"Youth flyer"}</small></div></button>`}
+function renderHomeFlyers(){
+  const fs=flyerSort().filter(f=>!f.past).slice(0,8);
+  $("#homeFlyersWrap").style.display=fs.length?"":"none";
+  LB.home=fs.map(flyItem);$("#homeFlyers").innerHTML=fs.map((f,i)=>flyCard(f,i,"home")).join("");
+}
+function flyersBlock(e){
+  const fl=X.flyers.filter(f=>f.eventId===e.id).sort((a,b)=>(a.createdAt||0)-(b.createdAt||0));
+  LB["ev-fl"]=fl.map(f=>({...f,kind:"flyers",sub:"Flyer · "+fmtRange(e)}));
+  return fl.length?`<div class="ev-flyers">${fl.map((f,i)=>`<img src="${f.thumb}" alt="Flyer: ${esc(f.title)}" onclick="openLB('ev-fl',${i})">`).join("")}<p class="hint" style="text-align:center">Tap the flyer to see it full size or save it</p></div>`:"";
+}
+function openFlyerSheet(eventId){
+  if(!role)return openLogin();
+  if(!myName)return openNameSheet(()=>openFlyerSheet(eventId));
+  let picked=null;
+  openSheet(head("Post a flyer","Shows on the event, the home page and the Wall","🖼️")+`<div class="sheet-body"><form class="form" id="flyForm">
+    <label class="drop">📎 Choose the flyer<br><span class="hint">A photo, screenshot, Canva export or PDF</span><input type="file" accept="image/*,application/pdf,.pdf" id="flyFile"></label>
+    <div class="previews" id="flyPrev"></div>
+    <label>For which event?<select name="eventId"><option value="">General flyer — not tied to one event</option>${eventOptions(eventId||"",{past:false})}</select></label>
+    <label>Title <span class="hint">(optional — uses the event name)</span><input name="title" maxlength="80"></label>
+    <div class="row"><button class="btn btn-gold" type="submit" id="flyGo" disabled>Post flyer</button><button class="btn btn-line" type="button" onclick="${eventId?`openEvent('${eventId}')`:"closeSheet()"}">Cancel</button></div></form></div>`);
+  $("#flyFile").onchange=async e=>{const f=e.target.files[0];if(!f)return;$("#flyGo").disabled=true;$("#flyPrev").innerHTML='<p class="hint">Getting it ready…</p>';
+    try{picked=await makeMedia(f,1800);$("#flyPrev").innerHTML=`<img class="one" src="${picked.thumb.data}" alt="Flyer preview">`;$("#flyGo").disabled=false}
+    catch(err){console.error(err);picked=null;$("#flyPrev").innerHTML='<p class="hint">Couldn’t read that file — try a photo or screenshot of the flyer.</p>'}};
+  $("#flyForm").onsubmit=async e=>{e.preventDefault();if(!picked)return;const f=Object.fromEntries(new FormData(e.target)),btn=$("#flyGo");btn.disabled=true;btn.textContent="Posting…";
+    try{const id=uid("f");await putMedia(id,picked.full.data);
+      await xPut("flyers",{id,eventId:f.eventId||"",title:f.title.trim()||(f.eventId&&evById(f.eventId)?.title)||"Youth flyer",thumb:picked.thumb.data,w:picked.full.w,h:picked.full.h,author:myName,createdAt:Date.now()});
+      confetti();toast("Flyer posted ✓");f.eventId?openEvent(f.eventId):closeSheet()}
+    catch(err){console.error(err);btn.disabled=false;btn.textContent="Post flyer";toast("Couldn’t post — check your connection")}};
+}
+
+/* ---------- photos ---------- */
+let photoFilter="all";
+function photosBlock(e){
+  const ph=X.photos.filter(p=>p.eventId===e.id).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+  if(!ph.length&&!role)return"";
+  LB["ev-ph"]=ph.map(p=>({...p,kind:"photos",title:p.caption||e.title,sub:fmtRange(e)}));
+  return `<div class="blk"><h4>📸 Photos ${role?`<button class="btn btn-line sm" onclick="openPhotoSheet('${e.id}')">+ Add photos</button>`:""}</h4>${ph.length?`<div class="thumbs">${ph.slice(0,8).map((p,i)=>`<button onclick="openLB('ev-ph',${i})" aria-label="Open photo"><img src="${p.thumb}" alt="" loading="lazy">${i===7&&ph.length>8?`<span class="plus">+${ph.length-8}</span>`:""}</button>`).join("")}</div>`:'<div class="empty-sm">No photos yet — add some after the activity.</div>'}</div>`;
+}
+function openPhotoSheet(eventId){
+  if(!role)return openLogin();
+  if(!myName)return openNameSheet(()=>openPhotoSheet(eventId));
+  let picked=[];
+  openSheet(head("Add photos","Shows on the Photo wall and the event","📸")+`<div class="sheet-body"><form class="form" id="phForm">
+    <label class="drop">📸 Choose photos<br><span class="hint">Up to 20 at a time</span><input type="file" accept="image/*" multiple id="phFile"></label>
+    <div class="previews" id="phPrev"></div>
+    <label>Which activity?<select name="eventId"><option value="">Just for fun — no event</option>${eventOptions(eventId||"",{desc:true})}</select></label>
+    <label>Caption <span class="hint">(optional — used for every photo in this batch)</span><input name="caption" maxlength="100"></label>
+    <p class="hint">Only post photos families are happy to share — anyone with the calendar link can see them.</p>
+    <div class="row"><button class="btn btn-gold" type="submit" id="phGo" disabled>Post photos</button><button class="btn btn-line" type="button" onclick="${eventId?`openEvent('${eventId}')`:"closeSheet()"}">Cancel</button></div></form></div>`);
+  $("#phFile").onchange=async e=>{const files=[...e.target.files].slice(0,20);if(!files.length)return;picked=[];$("#phGo").disabled=true;
+    for(let i=0;i<files.length;i++){$("#phPrev").innerHTML=picked.map(p=>`<img src="${p.thumb.data}" alt="">`).join("")+`<p class="hint" style="grid-column:1/-1">Getting ${i+1} of ${files.length} ready…</p>`;
+      try{picked.push(await makeMedia(files[i],1600))}catch(err){console.error(err)}}
+    $("#phPrev").innerHTML=picked.map(p=>`<img src="${p.thumb.data}" alt="">`).join("")||'<p class="hint">Couldn’t read those files.</p>';
+    $("#phGo").disabled=!picked.length;$("#phGo").textContent=`Post ${picked.length} photo${picked.length===1?"":"s"}`};
+  $("#phForm").onsubmit=async e=>{e.preventDefault();if(!picked.length)return;const f=Object.fromEntries(new FormData(e.target)),btn=$("#phGo");btn.disabled=true;
+    let n=0;try{for(const p of picked){btn.textContent=`Posting ${n+1} of ${picked.length}…`;const id=uid("p");await putMedia(id,p.full.data);
+        await xPut("photos",{id,eventId:f.eventId||"",caption:f.caption.trim(),thumb:p.thumb.data,w:p.full.w,h:p.full.h,author:myName,createdAt:Date.now()+n});n++}
+      confetti();toast(`${n} photo${n===1?"":"s"} posted ✓`);f.eventId?openEvent(f.eventId):closeSheet()}
+    catch(err){console.error(err);btn.disabled=false;btn.textContent="Try again";toast(`Posted ${n} — the rest didn’t go through`)}};
+}
+function renderPhotoWall(){
+  const ph=[...X.photos].sort((a,b)=>(b.createdAt||0)-(a.createdAt||0)),evIds=[...new Set(ph.map(p=>p.eventId).filter(id=>id&&evById(id)))];
+  if(photoFilter!=="all"&&!evIds.includes(photoFilter))photoFilter="all";
+  $("#photoFilters").innerHTML=evIds.length?`<button class="chip ${photoFilter==="all"?"on":"off"}" style="--c:#B8691E" data-pf="all">All · ${ph.length}</button>`+evIds.map(id=>{const e=evById(id);return `<button class="chip ${photoFilter===id?"on":"off"}" style="--c:${cat(e.cat).color}" data-pf="${id}"><span class="dot"></span>${esc(e.title)} · ${ph.filter(p=>p.eventId===id).length}</button>`}).join(""):"";
+  const show=ph.filter(p=>photoFilter==="all"||p.eventId===photoFilter);
+  LB.wallph=show.map(p=>{const e=p.eventId&&evById(p.eventId);return {...p,kind:"photos",title:p.caption||e?.title||"Youth photo",sub:e?fmtRange(e):""}});
+  $("#photoWall").innerHTML=show.length?show.map((p,i)=>`<button onclick="openLB('wallph',${i})"><img src="${p.thumb}" alt="${esc(LB.wallph[i].title)}" loading="lazy" ${p.w?`width="${p.w}" height="${p.h}"`:""} style="height:auto"><span class="cap">${esc(LB.wallph[i].title)}</span></button>`).join(""):'<div class="card empty" style="column-span:all">No photos yet. After an activity, leaders can post the best moments here 📸</div>';
+}
+$("#photoFilters").addEventListener("click",e=>{const b=e.target.closest("[data-pf]");if(!b)return;photoFilter=b.dataset.pf;renderPhotoWall()});
+
+/* ---------- lightbox ---------- */
+let lbList=[],lbI=0,lbOpen=false;
+function openLB(grp,i){
+  lbList=LB[grp]||[];if(!lbList[i])return;lbI=i;
+  if(!lbOpen)history.pushState({...(history.state||{}),lb:1},"",location.href);
+  lbOpen=true;$("#lb").classList.add("open");document.body.style.overflow="hidden";showLB();
+}
+async function showLB(){
+  const it=lbList[lbI],img=$("#lbImg");if(!it)return;img.src=it.thumb;img.alt=it.title||"";
+  $("#lbCap").innerHTML=`${esc(it.title||"")}<small>${esc(it.sub||"")}${it.author?" · by "+esc(it.author):""}</small>`;
+  $("#lbCount").textContent=lbList.length>1?`${lbI+1} / ${lbList.length}`:"";
+  $("#lbPrev").style.visibility=$("#lbNext").style.visibility=lbList.length>1?"visible":"hidden";
+  const del=$("#lbDel");del.style.display=canEdit(it)?"":"none";delete del.dataset.arm;del.textContent="🗑️";
+  const want=it.id,full=await getMedia(it.id);if(full&&lbOpen&&lbList[lbI]?.id===want)img.src=full;
+}
+function hideLB(){lbOpen=false;$("#lb").classList.remove("open");if(!sheetOpen)document.body.style.overflow=""}
+function closeLB(){if(history.state&&history.state.lb)history.back();else hideLB()}
+function stepLB(n){if(lbList.length<2)return;lbI=(lbI+n+lbList.length)%lbList.length;buzz(4);showLB()}
+async function saveLB(){
+  const it=lbList[lbI];if(!it)return;const d=(await getMedia(it.id))||it.thumb;
+  const blob=await (await fetch(d)).blob(),name=(it.title||"youth-photo").replace(/[^\w]+/g,"-").replace(/^-|-$/g,"")+".jpg";
+  try{const file=new File([blob],name,{type:"image/jpeg"});if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:it.title});return}}catch(e){if(e.name==="AbortError")return}
+  dl(blob,name);toast("Saved ⬇️");
+}
+function delLB(btn){
+  const it=lbList[lbI];if(!it||!canEdit(it))return;
+  if(!btn.dataset.arm){btn.dataset.arm=1;btn.textContent="✓?";toast("Tap again to delete");setTimeout(()=>{if(btn.dataset.arm){delete btn.dataset.arm;btn.textContent="🗑️"}},2600);return}
+  Promise.all([xDel(it.kind,it.id),delMedia(it.id)]).then(()=>{toast("Deleted");lbList.splice(lbI,1);if(!lbList.length)closeLB();else{lbI=lbI%lbList.length;showLB()}}).catch(()=>toast("Couldn’t delete"));
+}
+(function(){const st=$("#lbStage");let x0=null,y0=null;
+  st.addEventListener("touchstart",e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))stepLB(dx<0?1:-1);else if(dy>90&&Math.abs(dy)>Math.abs(dx))closeLB();x0=null},{passive:true});
+  st.addEventListener("click",e=>{if(e.target===st)closeLB()});
+})();
+
+/* ---------- sign-ups (rides, snacks, supplies) ---------- */
+function parseSlots(txt){
+  const seen=new Set();
+  return String(txt||"").split("\n").map(l=>l.trim()).filter(Boolean).map(l=>{
+    const m=l.match(/^(.+?)(?:\s*[·|:x×\-–—]\s*|\s+)(\d{1,3})\s*$/);const label=(m?m[1]:l).trim(),need=m?+m[2]:0;
+    let id=label.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"slot";while(seen.has(id))id+="-2";seen.add(id);
+    return {id,label,need};
+  }).slice(0,8);
+}
+function signupsBlock(e){
+  if(!e.slots||!e.slots.length)return"";
+  const my=lsGet("y_mySign",[]),sus=X.signups.filter(s=>s.eventId===e.id);
+  return `<div class="blk"><h4>🙋 Sign-ups<span class="hint" style="text-transform:none;letter-spacing:0;font-weight:600">Parents & leaders — grab a spot</span></h4>${e.slots.map(sl=>{
+    const list=sus.filter(s=>s.slot===sl.id).sort((a,b)=>(a.createdAt||0)-(b.createdAt||0)),full=sl.need&&list.length>=sl.need;
+    return `<div class="slot"><div class="slot-top"><b>${esc(sl.label)}</b><span class="cnt">${list.length}${sl.need?" / "+sl.need:""}${full?" ✓":""}</span><button class="btn ${full?"btn-line":"btn-gold"} sm" onclick="openSignup('${e.id}','${sl.id}')" ${full?"disabled":""}>${full?"Full":"Sign up"}</button></div>
+    ${sl.need?`<div class="bar"><i style="width:${Math.min(100,list.length/sl.need*100)}%"></i></div>`:""}
+    ${list.length?`<div class="who">${list.map(s=>`<span>${esc(s.name)}${s.note?` <small>· ${esc(s.note)}</small>`:""}${(my.includes(s.id)||role)?`<button onclick="unSign('${s.id}')" aria-label="Remove ${esc(s.name)}">✕</button>`:""}</span>`).join("")}</div>`:""}</div>`}).join("")}</div>`;
+}
+function openSignup(eid,slotId){
+  const e=evById(eid),sl=e?.slots?.find(s=>s.id===slotId);if(!sl)return;
+  openSheet(head("Sign up",`${sl.label} · ${e.title}`,"🙋")+`<div class="sheet-body"><form class="form" id="suForm">
+    <label>Your name<input name="name" required maxlength="40" value="${esc(localStorage.getItem("y_signName")||myName||"")}" placeholder="e.g. Sis. Fa"></label>
+    <label>Note <span class="hint">(optional)</span><input name="note" maxlength="60" placeholder="${/ride|driv|car|seat/i.test(sl.label)?"e.g. 4 seats, leaving from the church":"e.g. chips & salsa"}"></label>
+    <div class="row"><button class="btn btn-gold" type="submit">Sign me up</button><button class="btn btn-line" type="button" onclick="openEvent('${eid}')">Back</button></div></form></div>`,cat(e.cat).color);
+  $("#suForm").onsubmit=async ev=>{ev.preventDefault();const f=Object.fromEntries(new FormData(ev.target)),id=uid("u"),name=f.name.trim();if(!name)return;localStorage.setItem("y_signName",name);
+    try{await xPut("signups",{id,eventId:eid,slot:slotId,name,note:f.note.trim(),createdAt:Date.now()});lsSet("y_mySign",[...lsGet("y_mySign",[]),id]);buzz([12,40,12]);confetti();toast("You’re signed up — thank you! 🙌");openEvent(eid)}
+    catch(err){console.error(err);toast("Couldn’t sign up — check your connection")}};
+}
+async function unSign(id){try{await xDel("signups",id);lsSet("y_mySign",lsGet("y_mySign",[]).filter(x=>x!==id));toast("Removed")}catch{toast("Couldn’t remove")}}
+
+/* ---------- roster, birthdays, permission forms ---------- */
+const fmtBday=md=>{const [m,d]=md.split("-").map(Number);return `${MON[m-1].slice(0,3)} ${d}`};
+function upcomingBdays(days=7){
+  const now=new Date();now.setHours(0,0,0,0);
+  return X.roster.filter(r=>r.bday).map(r=>{const [m,d]=r.bday.split("-").map(Number);let dt=new Date(now.getFullYear(),m-1,d);if(dt<now)dt=new Date(now.getFullYear()+1,m-1,d);return {...r,dt,inDays:Math.round((dt-now)/864e5)}})
+    .filter(r=>r.inDays<days).sort((a,b)=>a.inDays-b.inDays);
+}
+function renderBday(){
+  const box=$("#bdayCard"),list=upcomingBdays();
+  if(!list.length){box.style.display="none";return}
+  box.style.display="";
+  box.innerHTML=`<span class="cake">🎂</span><div><small>Birthday shout-out</small><b>${list.some(r=>r.inDays===0)?"Happy birthday today! 🎉":"Birthdays this week"}</b><div class="names">${list.map(r=>`<span>${esc(r.name)}<em>${r.inDays===0?"today!":r.inDays===1?"tomorrow":DOW[r.dt.getDay()]+" "+r.dt.getDate()}</em></span>`).join("")}</div></div>`;
+  if(list.some(r=>r.inDays===0)&&current==="home"&&!sessionStorage.getItem("y_bdc")){sessionStorage.setItem("y_bdc","1");setTimeout(confetti,900)}
+}
+function openRoster(editId){
+  if(!role)return openLogin();
+  const r=editId?X.roster.find(x=>x.id===editId):null,list=[...X.roster].sort((a,b)=>(a.org||"").localeCompare(b.org||"")||a.name.localeCompare(b.name));
+  openSheet(head("Youth roster","Birthdays · permission forms","👥")+`<div class="sheet-body">
+    <form class="form" id="rosForm">
+      <div class="two"><label>Name<input name="name" required maxlength="40" value="${esc(r?.name||"")}" placeholder="First name + last initial"></label>
+      <label>Group<select name="org"><option value="YW" ${r?.org==="YW"?"selected":""}>Young Women</option><option value="YM" ${r?.org==="YM"?"selected":""}>Young Men</option></select></label></div>
+      <label>Birthday <span class="hint">(optional — only the month and day are saved)</span><input type="date" name="bday" value="${r?.bday?"2000-"+r.bday:""}"></label>
+      <div class="row"><button class="btn btn-gold" type="submit">${r?"Save":"+ Add to roster"}</button>${r?`<button class="btn btn-line" type="button" onclick="openRoster()">Cancel</button>`:""}</div>
+    </form>
+    <p class="hint" style="margin:12px 0 4px">Names show on birthday shout-outs to anyone with the link, so use first name + last initial.</p>
+    <div>${list.length?list.map(x=>`<div class="roster-row"><span class="org ${x.org}">${x.org}</span><b>${esc(x.name)}</b><small>${x.bday?"🎂 "+fmtBday(x.bday):""}</small><button class="btn btn-line sm" onclick="openRoster('${x.id}')">Edit</button><button class="btn btn-danger sm" onclick="armDel(this,()=>xDel('roster','${x.id}').then(()=>openRoster()))">✕</button></div>`).join(""):'<div class="empty-sm">No one on the roster yet.</div>'}</div>
+  </div>`,"#7B61C9");
+  $("#rosForm").onsubmit=async ev=>{ev.preventDefault();const f=Object.fromEntries(new FormData(ev.target));
+    try{await xPut("roster",{id:r?.id||uid("r"),name:f.name.trim(),org:f.org,bday:f.bday?f.bday.slice(5):""});toast(r?"Saved ✓":"Added ✓");openRoster()}catch{toast("Couldn’t save")}};
+  if(!r)setTimeout(()=>$("#rosForm [name=name]")?.focus(),150);
+}
+const rosterFor=e=>X.roster.filter(r=>e.cat==="yw"?r.org==="YW":e.cat==="ym"?r.org==="YM":true).sort((a,b)=>a.name.localeCompare(b.name));
+const formsDoc=id=>X.forms.find(f=>f.id===id)||{in:{}};
+const formsDone=(id,ros)=>ros.filter(r=>formsDoc(id).in?.[r.id]).length;
+function formsBlock(e){
+  if(!e.needsForm)return"";
+  const ros=rosterFor(e);
+  return `<div class="blk form-blk"><h4>📝 Permission form required</h4><p style="font-size:14px;color:var(--ink-2)">Have a parent fill it out and turn it in to your leaders before the activity.</p>
+    <div class="row" style="margin-top:10px">${e.formLink?`<a class="btn btn-line sm" href="${esc(e.formLink)}" target="_blank" rel="noopener">Open the form ↗</a>`:""}${role?`<button class="btn btn-dark sm" onclick="openForms('${e.id}')">✅ ${formsDone(e.id,ros)} of ${ros.length} turned in</button>`:""}</div></div>`;
+}
+function openForms(eid){
+  if(!role)return;const e=evById(eid);if(!e)return;
+  const ros=rosterFor(e),fd=formsDoc(eid);
+  openSheet(head("Permission forms",e.title,"📝")+`<div class="sheet-body">
+    <p class="hint" style="margin-bottom:12px;font-size:14px"><b id="fCount">${formsDone(eid,ros)}</b> of ${ros.length} turned in${e.cat==="yw"?" · Young Women":e.cat==="ym"?" · Young Men":""}. Tap a name to check it off.</p>
+    ${ros.length?ros.map(r=>`<label class="formchk ${fd.in?.[r.id]?"on":""}"><input type="checkbox" data-r="${r.id}" ${fd.in?.[r.id]?"checked":""}><span style="flex:1">${esc(r.name)}</span><span class="org ${r.org}">${r.org}</span></label>`).join(""):`<div class="empty-sm" style="margin-bottom:10px">No youth on the roster yet.</div><button class="btn btn-line sm" onclick="openRoster()">👥 Open the roster</button>`}
+    <div class="row" style="margin-top:12px"><button class="btn btn-line" onclick="openEvent('${eid}')">← Back to event</button></div></div>`,"#3A9D5D");
+  $$("#sheet [data-r]").forEach(c=>c.onchange=()=>{c.closest(".formchk").classList.toggle("on",c.checked);buzz(4);
+    const n=$$("#sheet [data-r]").filter(x=>x.checked).length;$("#fCount").textContent=n;
+    xMerge("forms",eid,{in:{[c.dataset.r]:c.checked}}).catch(()=>toast("Couldn’t save"))});
+}
+
+/* ---------- polls & idea box ---------- */
+function renderPolls(){
+  const votes=lsGet("y_votes",{});
+  const ps=X.polls.filter(p=>p.open!==false||role).sort((a,b)=>(b.open!==false)-(a.open!==false)||(b.createdAt||0)-(a.createdAt||0));
+  $("#pollList").innerHTML=ps.length?ps.map(p=>{
+    const v=p.votes||{},cnt=i=>Math.max(0,v[i]||0),tot=p.opts.reduce((s,_,i)=>s+cnt(i),0),my=votes[p.id],closed=p.open===false,showRes=my!==undefined||closed||role;
+    return `<div class="card poll"><h4>${esc(p.q)}</h4>${p.opts.map((o,i)=>{const pc=tot?Math.round(cnt(i)/tot*100):0;
+      return `<button class="opt ${my===i?"mine":""}" onclick="vote('${p.id}',${i})" ${closed?"disabled":""}><i style="width:${showRes?pc:0}%"></i><span>${my===i?"✓ ":""}${esc(o)}</span><span>${showRes?pc+"%":""}</span></button>`}).join("")}
+      <div class="meta2"><span>${tot} vote${tot===1?"":"s"}${closed?" · closed":my===undefined?" · tap to vote":" · tap another to change"}</span>${role?`<span style="margin-left:auto;display:flex;gap:6px"><button class="btn btn-line sm" onclick="xMerge('polls','${p.id}',{open:${closed}})">${closed?"Reopen":"Close"}</button>${canEdit(p)?`<button class="btn btn-danger sm" onclick="armDel(this,()=>xDel('polls','${p.id}'),'Poll deleted')">Delete</button>`:""}</span>`:""}</div></div>`}).join(""):'<div class="card empty">No polls right now.</div>';
+}
+async function vote(pid,i){
+  const votes=lsGet("y_votes",{}),prev=votes[pid];if(prev===i)return;
+  votes[pid]=i;lsSet("y_votes",votes);buzz(8);
+  try{if(prev!==undefined)await xInc("polls",pid,"votes."+prev,-1);await xInc("polls",pid,"votes."+i,1);if(prev===undefined){confetti();toast("Vote in ✓")}}
+  catch(e){console.error(e);if(prev===undefined)delete votes[pid];else votes[pid]=prev;lsSet("y_votes",votes);toast("Couldn’t vote — check your connection")}
+  renderPolls();
+}
+function openPollSheet(pre){
+  if(!role)return openLogin();
+  if(!myName)return openNameSheet(()=>openPollSheet(pre));
+  openSheet(head("New poll","Ask the youth","📊")+`<div class="sheet-body"><form class="form" id="pollForm">
+    <label>Question<input name="q" required maxlength="100" value="${esc(pre?.q||"")}" placeholder="What should we do for the next combined activity?"></label>
+    <label>Choices <span class="hint">(one per line, 2–6)</span><textarea name="opts" required placeholder="Escape room&#10;Service at the food bank&#10;Volleyball night">${esc((pre?.opts||[]).join("\n"))}</textarea></label>
+    <button class="btn btn-gold" type="submit">Post poll</button></form></div>`);
+  $("#pollForm").onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),opts=f.opts.split("\n").map(x=>x.trim()).filter(Boolean).slice(0,6);
+    if(opts.length<2){toast("Add at least 2 choices");return}
+    try{await xPut("polls",{id:uid("q"),q:f.q.trim(),opts,votes:{},open:true,author:myName,createdAt:Date.now()});closeSheet();confetti();toast("Poll posted ✓")}catch{toast("Couldn’t post")}};
+}
+function pollFromIdeas(){
+  const top=X.ideas.filter(x=>x.approved&&!x.planned).sort((a,b)=>(b.hearts||0)-(a.hearts||0)).slice(0,4).map(x=>x.text);
+  openPollSheet({q:"Which should we do next?",opts:top});
+}
+function renderIdeas(){
+  const mineIds=lsGet("y_myIdeas",[]),hearts=lsGet("y_hearts",[]);
+  const list=X.ideas.filter(x=>x.approved||role||mineIds.includes(x.id)).sort((a,b)=>(!!a.approved-!!b.approved)*(role?1:0)||(!!a.planned-!!b.planned)||(b.hearts||0)-(a.hearts||0)||(b.createdAt||0)-(a.createdAt||0));
+  const pend=role?X.ideas.filter(x=>!x.approved).length:0;
+  $("#ideaNote").innerHTML=pend?`<span class="tag pending" style="font-size:12px">${pend} waiting for your OK</span>`:"";
+  $("#ideaList").innerHTML=list.length?list.map(x=>{const on=hearts.includes(x.id);
+    return `<div class="card idea"><button class="heart ${on?"on":""}" onclick="heartIdea('${x.id}')" ${x.approved?"":"disabled"} aria-label="Heart this idea">${on?"❤️":"🤍"}<b>${Math.max(0,x.hearts||0)}</b></button><div style="flex:1;min-width:0"><p>${esc(x.text)}${x.planned?'<span class="tag planned">✓ Planned</span>':""}${!x.approved?'<span class="tag pending">Waiting for a leader’s OK</span>':""}</p><small>— ${x.name?esc(x.name):"anonymous"}</small>
+    ${role?`<div class="idea-acts">${!x.approved?`<button class="btn btn-gold sm" onclick="xMerge('ideas','${x.id}',{approved:true})">✓ Approve</button>`:`<button class="btn btn-line sm" onclick="xMerge('ideas','${x.id}',{planned:${!x.planned}})">${x.planned?"Unmark planned":"✓ Mark planned"}</button>`}<button class="btn btn-danger sm" onclick="armDel(this,()=>xDel('ideas','${x.id}'))">Remove</button></div>`:""}</div></div>`}).join(""):'<div class="card empty">No ideas yet — be the first! 💡</div>';
+  $("#ideaPollBtn").innerHTML=role&&X.ideas.filter(x=>x.approved&&!x.planned).length>=2?'<button class="btn btn-line sm" onclick="pollFromIdeas()">📊 Make a poll from the top ideas</button>':"";
+}
+async function heartIdea(id){
+  const h=lsGet("y_hearts",[]),on=h.includes(id);lsSet("y_hearts",on?h.filter(x=>x!==id):[...h,id]);buzz(on?4:[8,30,8]);
+  try{await xInc("ideas",id,"hearts",on?-1:1)}catch{toast("Couldn’t save")}renderIdeas();
+}
+$("#ideaForm").onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),text=f.text.trim();if(!text)return;const id=uid("i");
+  try{await xPut("ideas",{id,text,name:f.name.trim(),hearts:0,approved:!!role,planned:false,createdAt:Date.now()});lsSet("y_myIdeas",[...lsGet("y_myIdeas",[]),id]);e.target.reset();buzz([12,40,12]);confetti();toast(role?"Idea posted ✓":"Thanks! A leader will OK it soon 💡");renderIdeas()}
+  catch(err){console.error(err);toast("Couldn’t send — check your connection")}};
+
+/* ---------- the Wall ---------- */
+function renderWall(){
+  if(!$("#flyerGrid"))return;
+  $("#wallFlyerAct").innerHTML=role?'<button class="btn btn-gold sm" onclick="openFlyerSheet()">+ Post flyer</button>':"";
+  $("#wallPollAct").innerHTML=role?'<button class="btn btn-gold sm" onclick="openPollSheet()">+ New poll</button>':"";
+  $("#wallPhotoAct").innerHTML=role?'<button class="btn btn-gold sm" onclick="openPhotoSheet()">+ Add photos</button>':"";
+  const fs=flyerSort();LB.wall=fs.map(flyItem);
+  $("#flyerGrid").innerHTML=fs.length?fs.map((f,i)=>flyCard(f,i,"wall")).join(""):'<div class="card empty" style="grid-column:1/-1">No flyers yet. Leaders can post one from any event.</div>';
+  renderPolls();renderIdeas();renderPhotoWall();
+}
+document.addEventListener("click",e=>{const j=e.target.closest("[data-jump]");if(!j)return;e.preventDefault();document.getElementById(j.dataset.jump)?.scrollIntoView({behavior:"smooth",block:"start"})});
+
 /* ---------- Boot ---------- */
 if("IntersectionObserver" in window){new IntersectionObserver(es=>es.forEach(en=>en.target.classList.toggle("paused",!en.isIntersecting)),{threshold:0}).observe($("#hero"))}
 document.addEventListener("visibilitychange",()=>document.body.classList.toggle("hidden",document.hidden));
-{const h=location.hash.replace("#","");if(["calendar","resources","share"].includes(h))go(h,false);}
+{const h=location.hash.replace("#","");if(["calendar","resources","share","wall"].includes(h))go(h,false);}
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 initStore().then(()=>{
   const m=location.hash.match(/^#e=(.+)$/);if(m){history.replaceState(null,"",location.pathname+location.search);setTimeout(()=>openEvent(decodeURIComponent(m[1])),300)}
